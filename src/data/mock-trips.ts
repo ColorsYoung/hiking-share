@@ -13,9 +13,15 @@ export const MOCK_TRIPS: Trip[] = [
     },
     budget: 24000,
     costPerPerson: 3000,
-    description: "Conquer the 3rd highest peak in Thailand. 2 days 1 night. Looking for friendly people to verify costs.",
-    image: "https://images.unsplash.com/photo-1533240332313-0db49b459ad6?auto=format&fit=crop&q=80&w=1000",
-    checklist: ["Tent", "Sleeping Bag", "Headlamp", "Warm Clothes"],
+    description: "Experience breathtaking views and challenging trails on this iconic mountain. Perfect for adventure seekers looking to push their limits while enjoying stunning natural beauty.",
+    image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1519904981063-b0cf448d479e?auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&q=80"
+    ],
+    checklist: ["Tent", "Sleeping Bag", "Headlamp", "First Aid Kit"],
     status: "open",
     category: "Trekking",
   },

@@ -12,6 +12,7 @@ export interface Trip {
   costPerPerson: number; // Calculated
   description: string;
   image: string;
+  images?: string[]; // Multiple images for gallery
   checklist: string[];
   status: "open" | "full" | "completed" | "cancelled";
   category: "Hiking" | "Trekking" | "Camping" | "Climbing";
