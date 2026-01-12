@@ -1,0 +1,58 @@
+import { Trip } from "@/types";
+
+export const MOCK_TRIPS: Trip[] = [
+  {
+    id: "1",
+    title: "Doi Luang Chiang Dao Stargazing",
+    location: "Chiang Dao, Chiang Mai",
+    date: "2024-11-15",
+    difficulty: 3,
+    members: {
+      current: 4,
+      max: 8,
+    },
+    budget: 24000,
+    costPerPerson: 3000,
+    description: "Conquer the 3rd highest peak in Thailand. 2 days 1 night. Looking for friendly people to verify costs.",
+    image: "https://images.unsplash.com/photo-1533240332313-0db49b459ad6?auto=format&fit=crop&q=80&w=1000",
+    checklist: ["Tent", "Sleeping Bag", "Headlamp", "Warm Clothes"],
+    status: "open",
+    category: "Trekking",
+  },
+  {
+    id: "2",
+    title: "Khao Chang Phueak Adventure",
+    location: "Thong Pha Phum, Kanchanaburi",
+    date: "2024-12-05",
+    difficulty: 2,
+    members: {
+      current: 9,
+      max: 10,
+    },
+    budget: 15000,
+    costPerPerson: 1500,
+    description: "Highlights include the Knife Edge ridge. Need 1 more person to confirm the van booking.",
+    image: "https://images.unsplash.com/photo-1506152983158-b4a74a01c721?auto=format&fit=crop&q=80&w=1000",
+    checklist: ["Hiking Shoes", "Gloves", "Sunscreen"],
+    status: "open",
+    category: "Hiking",
+  },
+  {
+    id: "3",
+    title: "Phu Kradueng Weekend Chill",
+    location: "Phu Kradueng, Loei",
+    date: "2024-10-20",
+    difficulty: 1,
+    members: {
+      current: 5,
+      max: 5,
+    },
+    budget: 10000,
+    costPerPerson: 2000,
+    description: "Relaxing trip, eating Moo Krata on the top. Easy pace.",
+    image: "https://images.unsplash.com/photo-1502472584811-0a2f2ca45938?auto=format&fit=crop&q=80&w=1000",
+    checklist: ["Cash", "Camera", "Jacket"],
+    status: "full",
+    category: "Camping",
+  },
+];
